@@ -1,3 +1,11 @@
+## Repository Note
+
+Forked from the original team repository by Fahimah075:
+https://github.com/Fahimah075/kitchen-ppe-compliance-detection
+
+Maintained by Arathi (arathidhii-art), a member of the project team.
+
+
 # Kitchen Worker PPE Compliance Detection System
 
 A YOLOv8-based computer vision system that detects Personal Protective 
