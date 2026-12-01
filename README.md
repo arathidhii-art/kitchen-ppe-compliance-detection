@@ -1,9 +1,5 @@
-## Repository Note
-
-Forked from the original team repository by Fahimah075:
-https://github.com/Fahimah075/kitchen-ppe-compliance-detection
-
-Maintained by Arathi (arathidhii-art), a member of the project team.
+## Team
+Built as a team project by Arathi (arathidhii-art) and Fahimah (Fahimah075). 
 
 
 # Kitchen Worker PPE Compliance Detection System
